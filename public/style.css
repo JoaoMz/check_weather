@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Montserrat', san-serif;
+    font-weight: 300;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 80vh;
+    background-color: rgb(46, 42, 42);
+    
+}
+h1{
+    color: azure;
+    font-size:50px;
+}
+input{
+    width: 230px;
+    height: 32px;
+    border-radius:5px;
+    border:none;
+    padding: 10px;
+}
+button{
+    width:60px;
+    height: 32px;
+    background-color: rgb(70, 68, 68);
+    border:none;
+    border-radius:5px;
+    color: white;
+    cursor:pointer;
+}
+.search{
+    margin:15px
+}
+.panel{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 300px;
+    background-color: rgb(29, 29, 29);
+    border-radius:10px;
+    color: white;
+    padding:20px;
+    border:3px solid rgb(112, 111, 111);
+}
+
+.titulo{
+    font-size:30px;
+    margin-bottom:15px;
+    font-weight: bold;
+    
+}
+.panel_all{
+    display:flex;
+    gap:40px;
+}
+
+.panel_left{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    flex:1;
+    width:100%;
+    height: 100%;
+}
+
+.panel_right{
+    display:flex;
+    flex-direction:column;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    flex:1;
+    width:100%;
+    height: 100%;
+}
+.textTemp,.textVento{
+    font-size:15px;
+}
+.textgraus, .textKm{
+    margin-top:10px;
+    font-size:40px;
+    font-weight: bold;
+}
+sup, span{
+    font-size: 15px;
+}
+.circle{
+    width: 50px;
+    height: 50px;
+    border-radius:50%;
+    border: 1px solid white;
+    margin:auto;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-top: 25px;
+
+}
+img{
+    margin-top: 20px;
+}
+.circle_ponteir{
+    width:15px;
+    height:1px;
+    transform-origin: left;
+    background-color:white;
+    transform:rotate(20deg);
+}
